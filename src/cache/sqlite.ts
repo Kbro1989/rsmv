@@ -81,6 +81,8 @@ export class GameCacheLoader extends cache.CacheFileSource {
 					return table.updateIndexFile(data);
 				}
 				updateIndexFile = (data) => { throw new Error("cannot write root index"); }
+				dbget = async (query: string, args: any[]) => { throw new Error("dbget called for index cache"); }
+				dbrun = async (query: string, args: any[]) => { throw new Error("dbrun called for index cache"); }
 			} else {
 				let dbfile = path.resolve(this.cachedir, `js5-${major}.jcache`);
 				//need separate throw here since sqlite just crashes instead of throwing

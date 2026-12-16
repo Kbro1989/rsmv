@@ -7,5 +7,6 @@ export type vars = {
 	lifetime?: number | null
 	domaindefault?: true | null
 	wikisync?: true | null
+	unk09?: true | null
 	clientcode?: number | null
 };
